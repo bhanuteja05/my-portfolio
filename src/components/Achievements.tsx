@@ -4,10 +4,10 @@ import "./styles/Achievements.css";
 const achievements = [
   {
     icon: <FaTrophy />,
-    title: "Top 10% Globally on TryHackMe",
+    title: "Top 1% Globally on TryHackMe",
     description:
-      "Ranked in the top 10% of users worldwide on TryHackMe, showcasing consistent performance across hacking challenges, CTF rooms, and cybersecurity pathways.",
-    badge: "🏆 Elite",
+      "Ranked in the Top 1% of users worldwide on TryHackMe, demonstrating consistent hands-on mastery across SOC detection, web/network exploitation, Linux hardening, and digital forensics.",
+    badge: "🏆 Top 1%",
   },
   {
     icon: <FaFlagCheckered />,

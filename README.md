@@ -1,63 +1,21 @@
-# Futuristic Cybersecurity Developer Portfolio 🚀
+# Vadlakonda Bhanu Teja — Cybersecurity & Web3 Security Portfolio
 
-A highly interactive, 3D futuristic personal portfolio website for an ethical hacker & cybersecurity enthusiast. Built with React, Three.js, GSAP, and Tailwind-inspired styling.
+[![Portfolio Build CI](https://github.com/bhanuteja05/my-portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/bhanuteja05/my-portfolio/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-## 🔗 Live Demo
-[Deploy to Vercel and add your link here]
+Live Site: **[https://my-portfolio-opal-ten-31.vercel.app](https://my-portfolio-opal-ten-31.vercel.app)**
 
-## ✨ Features
-* **Interactive 3D Universe**: A central 3D rotating model powered by React Three Fiber.
-* **Cinematic Animations**: Smooth, complex timeline animations and scroll effects via GSAP.
-* **Custom Glowing Cursor**: A unique interactive cursor effect.
-* **Responsive Design**: Flawless experience across all devices.
-* **Component-Based Architecture**: Scalable React 18 frontend.
-* **Performance Optimized**: Lazy-loaded 3D models and vendor bundle splitting.
+Interactive React + TypeScript + Three.js + GSAP portfolio showcasing SOC operations (`SentinelX`), Smart Contract Security (`ChainSentinel`), GRC-as-Code (`FinNova Cloud`), Attack Surface Discovery (`ReconForge`), ML Phishing Detection (`PhishGuard AI`), `ShadowFox` internship experience, and verified CompTIA / AWS / Red Hat / Quick Heal credentials.
 
-## 🛠️ Tech Stack
-* **Frontend**: React 18, TypeScript, Vite
-* **3D Graphics**: Three.js, React Three Fiber, React Three Drei, Postprocessing
-* **Animations**: GSAP (GreenSock), SplitText
-* **Styling**: Vanilla CSS with modern custom properties and media queries
-* **Icons**: React Icons (Material Design)
+## Local Development
 
-## 🚀 Local Development
+```bash
+npm install
+npm run dev
+```
 
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/bhanuteja05/my-portfolio.git
-   cd my-portfolio
-   ```
+## Production Build
 
-2. **Install dependencies:**
-   ```bash
-   npm install
-   ```
-
-3. **Start the development server:**
-   ```bash
-   npm run dev
-   ```
-   *The app will be running at `http://localhost:5173`.*
-
-## 📦 Production Build
-
-To create an optimized production build:
 ```bash
 npm run build
 ```
-This will output static files into the `dist/` directory.
-
-## 🌐 Vercel Deployment
-
-This project is optimized for deployment on [Vercel](https://vercel.com/). A `vercel.json` is included to correctly handle client-side routing.
-
-1. Push your code to GitHub.
-2. Go to Vercel dashboard and click **Add New Project**.
-3. Import this repository.
-4. **Framework Preset**: Vite
-5. **Build Command**: `npm run build`
-6. **Output Directory**: `dist`
-7. Click **Deploy**.
-
-## 📝 License
-This project is open-source and available under the [MIT License](LICENSE).

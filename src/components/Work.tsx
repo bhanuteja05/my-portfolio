@@ -5,16 +5,37 @@ import { MdArrowBack, MdArrowForward, MdArrowOutward } from "react-icons/md";
 
 const projects = [
   {
+    title: "SentinelX SOC Lab",
+    category: "Enterprise SOC Detection & Incident Response",
+    tools: "Python, FastAPI, Wazuh SIEM, PostgreSQL 17, React, Docker, Sigma/YARA",
+    image: "/images/sentinelx.svg",
+    link: "https://github.com/bhanuteja05/sentinelx-soc",
+  },
+  {
+    title: "ChainSentinel Web3 Lab",
+    category: "Solidity Smart Contract Security & Auditing",
+    tools: "Solidity, Foundry, Python Static Analyzer, SARIF, EVM Exploit PoCs",
+    image: "/images/chainsentinel.svg",
+    link: "https://github.com/bhanuteja05/ChainSentinel-Web3-Security-Lab",
+  },
+  {
+    title: "FinNova GRC Suite",
+    category: "ISO 27001, NIST CSF 2.0, DPDP & GRC-as-Code",
+    tools: "ISO 27001:2022, NIST CSF 2.0, India DPDP Act, CERT-In, AWS IAM, Python",
+    image: "/images/finnova.svg",
+    link: "https://github.com/bhanuteja05/FinNova-GRC-Compliance-Suite",
+  },
+  {
     title: "ReconForge",
-    category: "Attack Surface Discovery Framework",
-    tools: "Python, Nmap, Subfinder, Amass, Nuclei, FFUF, HTTPX",
+    category: "Attack Surface Discovery & SARIF Reporting",
+    tools: "Python, Nmap, Subfinder, Amass, Nuclei, FFUF, HTTPX, SARIF 2.1.0",
     image: "/images/reconforge.svg",
     link: "https://github.com/bhanuteja05/ReconForge",
   },
   {
     title: "PhishGuard AI",
-    category: "AI Phishing Detection System",
-    tools: "Python, FastAPI, Machine Learning, HTML, CSS",
+    category: "ML & Heuristic Phishing Detection API",
+    tools: "Python, FastAPI, scikit-learn, Punycode/Entropy Heuristics, SQLite",
     image: "/images/phishguard.svg",
     link: "https://github.com/bhanuteja05/PhishGuard-AI-Phishing-Detection-System",
   },
@@ -54,7 +75,6 @@ const Work = () => {
         </h2>
 
         <div className="carousel-wrapper">
-          {/* Navigation Arrows */}
           <button
             className="carousel-arrow carousel-arrow-left"
             onClick={goToPrev}
@@ -72,7 +92,6 @@ const Work = () => {
             <MdArrowForward />
           </button>
 
-          {/* Slides */}
           <div className="carousel-track-container">
             <div
               className="carousel-track"
@@ -96,7 +115,13 @@ const Work = () => {
                           <span className="tools-label">Tech Stack</span>
                           <p>{project.tools}</p>
                         </div>
-                        <a href={project.link} target="_blank" rel="noopener noreferrer" className="project-view-link" data-cursor="disable">
+                        <a
+                          href={project.link}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="project-view-link"
+                          data-cursor="disable"
+                        >
                           View Project <MdArrowOutward />
                         </a>
                       </div>
@@ -114,7 +139,6 @@ const Work = () => {
             </div>
           </div>
 
-          {/* Dot Indicators */}
           <div className="carousel-dots">
             {projects.map((_, index) => (
               <button

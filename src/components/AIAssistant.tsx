@@ -4,14 +4,15 @@ import "./styles/AIAssistant.css";
 
 // Basic scripted responses for the AI assistant
 const KNOWLEDGE_BASE: Record<string, string> = {
-  "hello": "Hi there! I'm BT Assistant. How can I help you explore Bhanu Teja's portfolio?",
-  "hi": "Hello! I'm Bhanu Teja's AI assistant. What would you like to know?",
-  "who are you": "I am an AI assistant integrated into Bhanu Teja's portfolio to help you navigate and find information quickly.",
-  "about": "Bhanu Teja is a B.Tech CSE student specializing in cybersecurity, networking, and ethical hacking. He's passionate about exploring digital security. Check out the About section for more details!",
-  "skills": "Bhanu has expertise in Network Security, Ethical Hacking, Linux Administration, and Cloud architectures (AWS). Look at the Skills section for a full list.",
-  "projects": "He has built several projects related to cybersecurity and web development. You can see his featured work in the Projects section.",
-  "contact": "You can reach Bhanu via email at 19256bhanuteja@gmail.com, or through the Contact form at the bottom of the page.",
-  "default": "I'm not exactly sure how to answer that, but Bhanu Teja is always happy to chat! Feel free to send a message through the Contact section."
+  "hello": "Hi there! I'm BT Assistant. Ask me about Bhanu Teja's cybersecurity & Web3 security projects, certifications, or experience!",
+  "hi": "Hello! I'm Bhanu Teja's assistant. What would you like to know?",
+  "who are you": "I'm BT Assistant inside Bhanu Teja's portfolio — happy to share details on his SOC, VAPT, Cloud, GRC, and Solidity security work.",
+  "about": "Bhanu Teja is a 2027 B.Tech CSE (Cyber Security) undergrad at LPU, ranked Top 1% globally on TryHackMe, holding CompTIA CySA+, PenTest+, Security+, Network+, AWS SAA, and Quick Heal DFIR.",
+  "skills": "Skills include Python, FastAPI, PostgreSQL, React, Docker, Wazuh SIEM, Nmap, Nuclei, Burp Suite, AWS IAM, ISO 27001 / DPDP GRC, and Solidity smart contract security.",
+  "projects": "Featured projects: SentinelX SOC Lab (Wazuh+FastAPI+React, 272 tests), ChainSentinel (Solidity exploit PoCs & static analyzer), FinNova GRC Suite (ISO 27001 & AWS IAM auditor), ReconForge (SARIF recon), and PhishGuard AI.",
+  "experience": "Completed a Virtual Cybersecurity Internship at ShadowFox (Oct 2026), focusing on Nmap service enumeration and isolated VMware Kali/Windows lab workflows.",
+  "contact": "You can reach Bhanu at 19256bhanuteja@gmail.com, linkedin.com/in/bhanuteja007, or github.com/bhanuteja05.",
+  "default": "Ask me about Bhanu's projects, skills, ShadowFox experience, certifications, or contact details!"
 };
 
 type Message = {

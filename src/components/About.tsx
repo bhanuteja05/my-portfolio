@@ -29,13 +29,14 @@ const About = () => {
         <div className="about-me">
           <h3 className="title">About Me</h3>
           <p className="para">
-            Cybersecurity enthusiast and B.Tech CSE student at Lovely Professional
-            University with hands-on experience in penetration testing, network
-            security, and vulnerability assessment. Proficient in Python, Bash, C/C++,
-            and Solidity, with deep expertise in tools like Metasploit, Wireshark, Nmap,
-            and Burp Suite. AWS Solutions Architect Associate and CompTIA Network+
-            certified. Ranked in the Top 10% globally on TryHackMe. Passionate about
-            building automated security tools and defending digital infrastructure.
+            Cybersecurity-focused B.Tech CSE undergraduate at Lovely Professional
+            University (2023–2027) specializing in SOC operations, AppSec/VAPT,
+            AWS cloud security, GRC compliance (ISO 27001, NIST CSF 2.0, DPDP Act),
+            and Solidity smart contract security. Certified in CompTIA CySA+,
+            PenTest+, Security+, Network+, AWS Solutions Architect – Associate,
+            and Quick Heal DFIR, and ranked in the Top 1% globally on TryHackMe.
+            Passionate about shipping tested security platforms in Python, FastAPI,
+            PostgreSQL, React, Docker, and Solidity.
           </p>
         </div>
         <div className="profile-image-wrapper">

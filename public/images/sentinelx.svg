@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <rect width="800" height="450" rx="18" fill="#0B1120"/>
+  <rect x="28" y="28" width="744" height="394" rx="12" fill="#111827" stroke="#1E293B" stroke-width="2"/>
+  <rect x="52" y="54" width="220" height="28" rx="6" fill="#1D4ED8" fill-opacity="0.25"/>
+  <text x="66" y="73" fill="#60A5FA" font-family="monospace" font-size="14" font-weight="700">SENTINELX SOC LAB</text>
+  <text x="52" y="122" fill="#F8FAFC" font-family="sans-serif" font-size="28" font-weight="700">Wazuh SIEM + FastAPI + React</text>
+  <text x="52" y="154" fill="#94A3B8" font-family="sans-serif" font-size="16">Automated Alert Ingestion · MITRE ATT&amp;CK · Active Containment · 272 Tests</text>
+  <rect x="52" y="196" width="215" height="95" rx="10" fill="#0F172A" stroke="#334155"/>
+  <text x="72" y="228" fill="#38BDF8" font-family="monospace" font-size="14">IOC ENGINE</text>
+  <text x="72" y="256" fill="#E2E8F0" font-family="sans-serif" font-size="14">IPv4 · Domain · URL · Hash</text>
+  <text x="72" y="276" fill="#64748B" font-family="sans-serif" font-size="12">RFC 1918 Filtering</text>
+  <rect x="292" y="196" width="215" height="95" rx="10" fill="#0F172A" stroke="#334155"/>
+  <text x="312" y="228" fill="#34D399" font-family="monospace" font-size="14">CORRELATION</text>
+  <text x="312" y="256" fill="#E2E8F0" font-family="sans-serif" font-size="14">24h Incident Cases</text>
+  <text x="312" y="276" fill="#64748B" font-family="sans-serif" font-size="12">PostgreSQL 17 + OpenSearch</text>
+  <rect x="532" y="196" width="215" height="95" rx="10" fill="#0F172A" stroke="#334155"/>
+  <text x="552" y="228" fill="#FBBF24" font-family="monospace" font-size="14">CONTAINMENT</text>
+  <text x="552" y="256" fill="#E2E8F0" font-family="sans-serif" font-size="14">Fail-Closed Guardrails</text>
+  <text x="552" y="276" fill="#64748B" font-family="sans-serif" font-size="12">Sigma · YARA · MITRE</text>
+  <rect x="52" y="324" width="695" height="62" rx="8" fill="#020617" stroke="#1E293B"/>
+  <text x="72" y="360" fill="#22C55E" font-family="monospace" font-size="14">$ docker compose up -d --build  # 272 backend pytest assertions verified</text>
+</svg>
